@@ -1,9 +1,0 @@
-{
-  "name": "SensorX Biomedical Calibration",
-  "short_name": "SensorX",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#071426",
-  "theme_color": "#071426",
-  "description": "Interactive Taylor series and Jacobian biomedical sensor calibration."
-}
